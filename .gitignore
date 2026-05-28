@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+checkpoints/
+data/
+*.npy
+*.pkl
+.venv/
+venv/
+.idea/
+.vscode/

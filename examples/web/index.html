@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Простой пример</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Заголовок</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="home">
+            <h2>Добро пожаловать</h2>
+            <p>Это простая семантическая HTML-страница.</p>
+            <button id="say-hi" type="button">Поздороваться</button>
+        </section>
+
+        <section id="about">
+            <h2>Карточки</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>Первая</h3>
+                    <p>Текст карточки.</p>
+                </article>
+                <article class="card">
+                    <h3>Вторая</h3>
+                    <p>Ещё текст.</p>
+                </article>
+                <article class="card">
+                    <h3>Третья</h3>
+                    <p>И ещё.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Форма</h2>
+            <form>
+                <label for="name">Имя</label>
+                <input id="name" type="text" name="name" required>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" name="email" required>
+
+                <label for="message">Сообщение</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+
+                <button type="submit">Отправить</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2024 Пример</p>
+    </footer>
+
+    <script>
+        document.getElementById('say-hi').addEventListener('click', () => {
+            alert('Привет!');
+        });
+    </script>
+</body>
+</html>
